@@ -19,6 +19,7 @@ public class MovieTheater {
 
         int choice;
 
+        // Menu 
         System.out.println("Welcome to the Movie Theater!");
 
         while (true) {
@@ -71,11 +72,11 @@ public class MovieTheater {
                             }
 
                             if (!found) {
-                                System.out.println("No available seats left.");
+                                System.out.println("Sorry, No available seats left.");
                             }
                         }
                     } else {
-                        System.out.println("Invalid seat selection.");
+                        System.out.println("Invalid seat selection. Select again.");
                     }
 
                     displaySeats(seats);
@@ -84,10 +85,10 @@ public class MovieTheater {
                 case 3:
                     displaySeats(seats);
 
-                    System.out.print("Enter row number (1-4) to cancel: ");
+                    System.out.print("Enter a row number (1-4) to cancel: ");
                     int cancelRow = input.nextInt() - 1;
 
-                    System.out.print("Enter seat number (1-5) to cancel: ");
+                    System.out.print("Enter a seat number (1-5) to cancel: ");
                     int cancelCol = input.nextInt() - 1;
 
                     if (cancelRow >= 0 && cancelRow < seats.length
@@ -107,7 +108,7 @@ public class MovieTheater {
                     break;
 
                 case 4:
-                    System.out.println("Thank you for using the Movie Theater reservation system. Goodbye!");
+                    System.out.println("Thank you for using our Movie Theater reservation system. Goodbye!");
                     input.close();
                     return;
 
